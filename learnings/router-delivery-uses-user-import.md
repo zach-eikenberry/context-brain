@@ -14,4 +14,7 @@ Checked against the Claude Code docs on 2026-12-10 (code.claude.com/docs/en/memo
   script writes them.
 - Verify what loaded with `/context all`.
 
-Not yet tested on the owner's Mac. Run the probe in `bin/setup-machine.sh` before trusting it.
+Observed 2026-12-22: a cloud session attached to this repo loaded `CLAUDE.md` through the
+symlink. HTML comments in the file were not passed to the session, so anything a session
+must see cannot live in a comment. Not yet tested on the owner's Mac: run the probe in
+`bin/setup-machine.sh` before trusting it.

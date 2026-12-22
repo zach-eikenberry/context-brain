@@ -6,7 +6,7 @@
 # Usage:   bash ~/context-brain/bin/setup-machine.sh
 # Verify:  start `claude` in any project subfolder, run `/context all`, and confirm
 #          ROUTER.md is listed under Memory files. Then ask: "What is the probe word?"
-#          The answer is in the last line of ROUTER.md.
+#          The answer is under "Probe" at the end of ROUTER.md.
 set -euo pipefail
 
 repo="$(cd "$(dirname "$0")/.." && pwd)"

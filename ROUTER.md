@@ -80,4 +80,6 @@ push them, and tell the owner to start a new session. Below 75 percent, keep goi
 - Never auto-apply a fix to this repo without the owner present.
 - Never correct a fact in a generated or exported file. Fix the page, then regenerate.
 
-<!-- Probe word: lighthouse. If a session can say it, this file loaded. -->
+## Probe
+
+Probe word: lighthouse. A session that can say it has loaded this file.
