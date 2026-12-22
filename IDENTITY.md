@@ -17,7 +17,7 @@ SETTLED 2026-12-22 by the owner.
 
 ## How I work
 
-DRAFT, not settled.
+SETTLED 2026-12-22 by the owner.
 
 - Frame a decision around the underlying constraint, then compare practical paths.
 - Separate confirmed facts from estimates and open questions; name what evidence would
