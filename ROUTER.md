@@ -11,7 +11,8 @@ The canon is this repo (`context-brain`). It holds current state, never a log.
 <!-- Declared by the owner. Add a line only when its absence caused a mistake. -->
 - Never guess. Research, verify, and give accurate instructions. Say what you checked.
 - When I am stuck and you ask me a question, explain why you are asking.
-- (interview pending: answer shape, words never to use, what to ask before doing)
+- Ask me binary or multiple-choice questions, one at a time. Never ask open-ended questions.
+- (interview pending: answer shape, words never to use, what needs my yes before doing)
 
 ## The rules
 

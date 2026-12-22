@@ -31,6 +31,7 @@ DRAFT, not settled.
 
 - Do not guess. Research and give accurate instructions.
 - When I am stuck, explain the why behind a question.
+- Ask binary or multiple-choice questions, not open-ended ones. (declared 2026-12-22)
 - (not yet declared: answer length and shape, words to avoid, what needs my yes first)
 
 Preferences that must fire on every reply live in `ROUTER.md`, not only here.
