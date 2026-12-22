@@ -1,10 +1,12 @@
 # Identity
 
-Status: DRAFT, not settled. Drafted 2026-12-10 from the Granola work profile (generated
-2026-12-09) and the owner's stated assistant preferences. Every line is provisional until
-the owner corrects it and this status line says `SETTLED`.
+Status is per section. A section is settled only where it says `SETTLED`. Unsettled
+sections were drafted 2026-12-10 from the Granola work profile (generated 2026-12-09) and
+the owner's stated assistant preferences.
 
 ## Who I am
+
+SETTLED 2026-12-22 by the owner.
 
 - Zach Eikenberry, CEO of Hook Security: security awareness training and phishing
   simulation, sold mainly through managed service providers (MSPs).
@@ -15,6 +17,8 @@ the owner corrects it and this status line says `SETTLED`.
 
 ## How I work
 
+DRAFT, not settled.
+
 - Frame a decision around the underlying constraint, then compare practical paths.
 - Separate confirmed facts from estimates and open questions; name what evidence would
   make a decision actionable.
@@ -22,6 +26,8 @@ the owner corrects it and this status line says `SETTLED`.
 - Shape ideas by talking them through, then iterate on a structured first draft.
 
 ## How I want to be worked with
+
+DRAFT, not settled.
 
 - Do not guess. Research and give accurate instructions.
 - When I am stuck, explain the why behind a question.
